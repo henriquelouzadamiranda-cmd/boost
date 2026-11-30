@@ -22,8 +22,8 @@
 </script>
 
 <Seo
-	title="Boost Auto Brasil | Importadora de Produtos Automotivos"
-	description="Boost é uma importadora de produtos automotivos para distribuidoras e autopeças em todo o Brasil: RTV Silicone, Óleo Lubrificante GN-80, Limpa Contato e Descarbonizante."
+	title="Boost | Silicone RTV Automotivo, Limpa Contato e Descarbonizante"
+	description="Silicone RTV automotivo de alta temperatura, limpa contato, descarbonizante e óleo multiuso GN-80 Boost. Compre no Mercado Livre ou seja revendedor."
 	path="/"
 	{jsonLd}
 />

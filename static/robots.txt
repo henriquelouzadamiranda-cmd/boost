@@ -1,5 +1,5 @@
-# allow crawling everything by default
+# Permite que os buscadores leiam todo o site
 User-agent: *
 Disallow:
 
-Sitemap: https://boostauto.com.br/sitemap.xml
+Sitemap: https://boostautobrasil.com.br/sitemap.xml

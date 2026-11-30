@@ -9,7 +9,7 @@
 		<div class="grid gap-8 md:grid-cols-4">
 			<div class="space-y-3">
 				<a href="/" class="inline-block">
-					<img src="/imgs/boost-logo.svg" alt="logo Boost" class="max-w-36" />
+					<img src="/imgs/boost-logo.svg" alt="Boost Auto Brasil" class="max-w-36" />
 				</a>
 				<p class="text-sm text-muted-foreground">
 					Importadora de produtos automotivos para distribuidoras e autopeças em todo o Brasil.

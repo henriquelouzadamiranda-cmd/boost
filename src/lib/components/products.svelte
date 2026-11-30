@@ -9,6 +9,11 @@
 	<div class="container mx-auto px-4">
 		<div class="text-center mb-12">
 			<h2 class="text-4xl md:text-5xl font-bold mb-4">NOSSOS PRODUTOS</h2>
+			<p class="text-muted-foreground">
+				<a href="/categorias/silicone-e-vedacao" class="underline hover:text-foreground">Silicone e vedação</a> ·
+				<a href="/categorias/lubrificantes" class="underline hover:text-foreground">Lubrificantes</a> ·
+				<a href="/categorias/limpeza-automotiva" class="underline hover:text-foreground">Limpeza automotiva</a>
+			</p>
 		</div>
 
 		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -17,7 +22,7 @@
 					<a href="/produtos/{product.slug}" class="aspect-square overflow-hidden block">
 						<img
 							src={product.image}
-							alt="{product.name} Boost"
+							alt={product.nomeCompleto}
 							class=" object-fill h-full hover:scale-105 transition-transform duration-300"
 						/>
 					</a>

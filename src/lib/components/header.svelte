@@ -7,7 +7,7 @@
 
 	const navItems = [
 		{ label: 'Sobre', href: '/#sobre' },
-		{ label: 'Produtos', href: '/#produtos' },
+		{ label: 'Produtos', href: '/produtos' },
 		{ label: 'Onde comprar', href: '/onde-comprar' },
 		{ label: 'Blog', href: '/blog' },
 		{ label: 'Contato', href: '/#contato' }
@@ -38,7 +38,7 @@
 			<!-- Logo -->
 			<a href="/" class="flex items-center gap-2">
 				<div class="text-2xl font-bold text-primary italic">
-					<img src="/imgs/boost-logo.svg" alt="logo Boost" class="max-w-36" fetchpriority="high" />
+					<img src="/imgs/boost-logo.svg" alt="Boost Auto Brasil" class="max-w-36" fetchpriority="high" />
 				</div>
 			</a>
 

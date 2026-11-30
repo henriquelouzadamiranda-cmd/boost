@@ -1,4 +1,6 @@
-export const SITE_URL = 'https://boostauto.com.br';
+// Endereço principal (oficial) do site. Se trocar de domínio, altere só aqui
+// e no static/robots.txt.
+export const SITE_URL = 'https://boostautobrasil.com.br';
 export const SITE_NAME = 'Boost Auto Brasil';
 export const DEFAULT_IMAGE = '/imgs/produtos_boost.webp';
 export const WHATSAPP = '+55-31-99880-4464';
@@ -23,7 +25,7 @@ export const organizationJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Organization',
 	name: SITE_NAME,
-	alternateName: 'Boost',
+	alternateName: ['Boost', 'Boost Brasil'],
 	url: SITE_URL,
 	logo: `${SITE_URL}/imgs/boost-logo.svg`,
 	description:

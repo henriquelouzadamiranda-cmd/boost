@@ -1,5 +1,6 @@
 import { getPosts } from '$lib/data/posts';
 import { products } from '$lib/data/products';
+import { categorias } from '$lib/data/categorias';
 import { SITE_URL } from '$lib/seo';
 
 // Gerado automaticamente no build: posts e produtos novos entram sozinhos no sitemap.
@@ -11,6 +12,12 @@ export async function GET() {
 
 	const urls = [
 		{ loc: `${SITE_URL}/`, lastmod: today, priority: '1.0' },
+		{ loc: `${SITE_URL}/produtos`, lastmod: today, priority: '0.9' },
+		...categorias.map((c) => ({
+			loc: `${SITE_URL}/categorias/${c.slug}`,
+			lastmod: today,
+			priority: '0.8'
+		})),
 		...products.map((p) => ({
 			loc: `${SITE_URL}/produtos/${p.slug}`,
 			lastmod: today,
