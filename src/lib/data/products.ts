@@ -74,7 +74,6 @@ export const products: Product[] = [
 			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Cinza e preto.',
 		image: '/imgs/boost_rtv-silicone.webp',
 		fotos: [
-			{ src: '/imgs/produtos/silicone-rtv-cinza-boost.webp', alt: 'Silicone RTV Boost cinza (grey) 105 g' },
 			{ src: '/imgs/produtos/silicone-rtv-preto-boost.webp', alt: 'Silicone RTV Boost preto (black) 105 g' },
 			{ src: '/imgs/produtos/silicone-rtv-boost-verso-instrucoes.webp', alt: 'Verso da embalagem do Silicone RTV Boost com instruções' }
 		],
@@ -164,7 +163,6 @@ export const products: Product[] = [
 			'Óleo lubrificante multiuso GN-80 Boost em spray: lubrifica, protege contra corrosão, remove óxidos e solta parafusos travados. Lata de 250 ml.',
 		image: '/imgs/boost_oleo-lubrificante-gn-80.webp',
 		fotos: [
-			{ src: '/imgs/produtos/oleo-gn-80-boost-frente.webp', alt: 'Óleo Lubrificante GN-80 Boost 250 ml, frente' },
 			{ src: '/imgs/produtos/oleo-gn-80-boost-com-canudo.webp', alt: 'Óleo Lubrificante GN-80 Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/oleo-gn-80-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Óleo Lubrificante GN-80 Boost' }
 		],
@@ -217,7 +215,6 @@ export const products: Product[] = [
 			'Limpa contato Boost em spray: seca rápido e remove sujeira, poeira, óleo e umidade de conectores elétricos e eletrônicos de carros, motos e aparelhos.',
 		image: '/imgs/boost_limpa-contato.webp',
 		fotos: [
-			{ src: '/imgs/produtos/limpa-contato-boost-frente.webp', alt: 'Limpa Contato Boost 250 ml, frente' },
 			{ src: '/imgs/produtos/limpa-contato-boost-com-canudo.webp', alt: 'Limpa Contato Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/limpa-contato-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Limpa Contato Boost' }
 		],
@@ -274,7 +271,6 @@ export const products: Product[] = [
 			'Descarbonizante Boost: limpa corpo de borboleta (TBI), válvulas de admissão e bicos. Para motores a álcool, gasolina, diesel e flex. Seguro para a sonda lambda.',
 		image: '/imgs/boost_descarbonizante.webp',
 		fotos: [
-			{ src: '/imgs/produtos/descarbonizante-boost-frente.webp', alt: 'Descarbonizante Boost 250 ml, frente' },
 			{ src: '/imgs/produtos/descarbonizante-boost-com-canudo.webp', alt: 'Descarbonizante Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/descarbonizante-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Descarbonizante Boost com instruções' }
 		],
