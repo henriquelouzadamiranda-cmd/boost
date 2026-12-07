@@ -66,10 +66,10 @@ export const products: Product[] = [
 	{
 		slug: 'rtv-silicone',
 		name: 'RTV Silicone',
-		nomeCompleto: 'Silicone RTV Automotivo Alta Temperatura Boost',
+		nomeCompleto: 'Silicone Boost para Motor – RTV Alta Temperatura',
 		categoria: 'silicone-e-vedacao',
 		description: 'Vedação perfeita e resistente.',
-		seoTitle: 'Silicone RTV Automotivo Alta Temperatura 343 °C | Boost',
+		seoTitle: 'Silicone Boost para Motor – RTV Alta Temperatura 343 °C',
 		seoDescription:
 			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Cinza e preto.',
 		image: '/imgs/boost_rtv-silicone.webp',
@@ -155,10 +155,10 @@ export const products: Product[] = [
 	{
 		slug: 'oleo-lubrificante-gn-80',
 		name: 'Óleo Lubrificante GN-80',
-		nomeCompleto: 'Óleo Lubrificante Multiuso GN-80 Spray Boost',
+		nomeCompleto: 'Óleo Lubrificante Boost GN-80 Multiuso Spray',
 		categoria: 'lubrificantes',
 		description: 'Lubrifica, remove e protege.',
-		seoTitle: 'Óleo Lubrificante Multiuso GN-80 Spray 250 ml | Boost',
+		seoTitle: 'Óleo Lubrificante Boost GN-80 Multiuso Spray 250 ml',
 		seoDescription:
 			'Óleo lubrificante multiuso GN-80 Boost em spray: lubrifica, protege contra corrosão, remove óxidos e solta parafusos travados. Lata de 250 ml.',
 		image: '/imgs/boost_oleo-lubrificante-gn-80.webp',
@@ -207,10 +207,10 @@ export const products: Product[] = [
 	{
 		slug: 'limpa-contato',
 		name: 'Limpa Contato',
-		nomeCompleto: 'Limpa Contato Spray Automotivo Boost',
+		nomeCompleto: 'Limpa Contato Boost Spray Automotivo',
 		categoria: 'limpeza-automotiva',
 		description: 'Limpeza que restaura a performance elétrica.',
-		seoTitle: 'Limpa Contato Spray Automotivo 250 ml | Boost',
+		seoTitle: 'Limpa Contato Boost Spray 250 ml',
 		seoDescription:
 			'Limpa contato Boost em spray: seca rápido e remove sujeira, poeira, óleo e umidade de conectores elétricos e eletrônicos de carros, motos e aparelhos.',
 		image: '/imgs/boost_limpa-contato.webp',
@@ -263,10 +263,10 @@ export const products: Product[] = [
 	{
 		slug: 'descarbonizante',
 		name: 'Descarbonizante',
-		nomeCompleto: 'Descarbonizante Automotivo Spray Boost',
+		nomeCompleto: 'Descarbonizante Boost – Limpa TBI e Admissão',
 		categoria: 'limpeza-automotiva',
 		description: 'Limpeza profunda do sistema de admissão.',
-		seoTitle: 'Descarbonizante Automotivo para TBI e Admissão | Boost',
+		seoTitle: 'Descarbonizante Boost – Limpa TBI e Admissão',
 		seoDescription:
 			'Descarbonizante Boost: limpa corpo de borboleta (TBI), válvulas de admissão e bicos. Para motores a álcool, gasolina, diesel e flex. Seguro para a sonda lambda.',
 		image: '/imgs/boost_descarbonizante.webp',
