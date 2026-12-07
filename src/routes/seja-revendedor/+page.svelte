@@ -115,9 +115,9 @@
 							<td class="p-3 font-medium">
 								<a href="/produtos/{p.slug}" class="hover:underline">{p.name}</a>
 							</td>
-							<td class="p-3">{p.specs[0].value}</td>
-							<td class="p-3">{p.specs[1].value}</td>
-							<td class="p-3">{p.specs[3].value}</td>
+							<td class="p-3">{p.dados.find((d) => d.label === 'Conteúdo')?.value ?? '-'}</td>
+							<td class="p-3">{p.specs.find((d) => d.label.endsWith('por caixa'))?.value ?? '-'}</td>
+							<td class="p-3">{p.specs.find((d) => d.label.startsWith('Peso'))?.value ?? '-'}</td>
 						</tr>
 					{/each}
 				</tbody>
