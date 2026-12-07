@@ -19,8 +19,8 @@ export type Product = {
 	seoDescription: string;
 	/** Foto principal */
 	image: string;
-	/** Fotos extras (verso do rótulo, caixa, aplicação...). Opcional. */
-	fotos?: string[];
+	/** Fotos extras (verso do rótulo, caixa, aplicação...), com descrição para o Google. Opcional. */
+	fotos?: { src: string; alt: string }[];
 	/** Texto "para que serve" (aceita HTML simples) */
 	desc: string;
 	/** Onde usar (lista) */
@@ -72,7 +72,11 @@ export const products: Product[] = [
 		seoTitle: 'Silicone RTV Automotivo Alta Temperatura 343 °C | Boost',
 		seoDescription:
 			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Cinza e preto.',
-		image: '/imgs/boost_rtv-silicone.webp',
+		image: '/imgs/produtos/silicone-rtv-cinza-boost.webp',
+		fotos: [
+			{ src: '/imgs/produtos/silicone-rtv-preto-boost.webp', alt: 'Silicone RTV Boost preto (black) 105 g' },
+			{ src: '/imgs/produtos/silicone-rtv-boost-verso-instrucoes.webp', alt: 'Verso da embalagem do Silicone RTV Boost com instruções' }
+		],
 		desc: 'O <strong>RTV Silicone Boost</strong> é um silicone automotivo de alta temperatura, também chamado de <strong>formador de juntas</strong> ou "cola de silicone para motor". Ele substitui ou complementa juntas de papel, cortiça e borracha, vedando contra óleos, água aditivada com glicóis, graxas e fluidos em geral.<br><br>Resiste à alta temperatura e aos ciclos de aquecimento e resfriamento do motor: trabalha estável até <strong>315 °C</strong>, com picos de até <strong>343 °C</strong>. Tem alta flexibilidade e não danifica os sensores de oxigênio (sonda lambda).<br><br>Disponível nas cores <strong>cinza</strong> e <strong>preto</strong>.',
 		ondeUsar: [
 			'Tampa de válvulas',
@@ -87,16 +91,17 @@ export const products: Product[] = [
 			'Injeção eletrônica'
 		],
 		comoUsar: [
-			'Remova toda a junta velha e os restos de silicone das duas superfícies.',
-			'Limpe e desengordure as superfícies e deixe secar bem. Silicone não gruda em peça com óleo.',
-			'Corte o bico do aplicador no diâmetro do cordão que você precisa.',
-			'Aplique um cordão contínuo e uniforme em uma das superfícies, contornando os furos dos parafusos por dentro.',
-			'Monte as peças e aperte os parafusos de forma uniforme, no tempo indicado no rótulo.',
-			'Espere a cura antes de colocar óleo ou água e ligar o motor. A cura total leva de 18 a 24 horas.'
+			'Remova a junta velha e deixe a superfície limpa e seca, livre de óleo e gordura.',
+			'Com a parte de cima da tampa, perfure o lacre do tubo.',
+			'Rosqueie o bico aplicador e corte a ponta.',
+			'Aplique uma camada uniforme de silicone ao redor do perímetro ou da superfície.',
+			'Monte as peças quando o silicone formar uma película, o que leva de 8 a 12 minutos.',
+			'Remova o excesso da superfície.',
+			'O silicone seca em 1 hora e cura totalmente entre 18 e 24 horas.'
 		],
 		cuidados: [
 			'Use a quantidade certa: excesso de silicone pode escorrer para dentro do motor.',
-			'Use em local ventilado e evite contato com os olhos.',
+			'O silicone ainda não curado irrita a pele e os olhos. Na pele, lave com água e sabão; nos olhos, lave com bastante água e procure atendimento médico.',
 			'Feche bem o tubo depois de usar.',
 			'Mantenha fora do alcance de crianças.',
 			'Leia sempre o rótulo antes de usar.'
@@ -107,8 +112,11 @@ export const products: Product[] = [
 			{ label: 'Temperatura de trabalho', value: 'Até 315 °C' },
 			{ label: 'Temperatura de pico', value: 'Até 343 °C' },
 			{ label: 'Resiste a', value: 'Óleos, água aditivada com glicóis, graxas e fluidos em geral' },
+			{ label: 'Formação de película', value: '8 a 12 minutos' },
+			{ label: 'Secagem', value: '1 hora' },
 			{ label: 'Cura total', value: '18 a 24 horas' },
-			{ label: 'Conteúdo', value: 'Tubo de 105 g' }
+			{ label: 'Conteúdo', value: 'Tubo de 105 g (3,7 oz)' },
+			{ label: 'Validade', value: '18 meses' }
 		],
 		specs: [
 			{ label: 'Tubos por caixa', value: '144 tubos' },
@@ -128,7 +136,12 @@ export const products: Product[] = [
 			{
 				pergunta: 'Quanto tempo o silicone leva para secar?',
 				resposta:
-					'Ele seca e sela como uma junta. A cura total leva de 18 a 24 horas. Siga o rótulo para o tempo de montagem.'
+					'Ele forma uma película em 8 a 12 minutos (hora de montar as peças), seca em 1 hora e cura totalmente entre 18 e 24 horas.'
+			},
+			{
+				pergunta: 'Qual a diferença entre o silicone cinza e o preto?',
+				resposta:
+					'Só a cor. A embalagem dos dois traz as mesmas indicações e a mesma resistência à temperatura (até 343 °C).'
 			},
 			{
 				pergunta: 'Pode usar perto da sonda lambda?',
@@ -148,8 +161,12 @@ export const products: Product[] = [
 		seoTitle: 'Óleo Lubrificante Multiuso GN-80 Spray 250 ml | Boost',
 		seoDescription:
 			'Óleo lubrificante multiuso GN-80 Boost em spray: lubrifica, protege contra corrosão, remove óxidos e solta parafusos travados. Lata de 250 ml.',
-		image: '/imgs/boost_oleo-lubrificante-gn-80.webp',
-		desc: 'O <strong>Óleo Lubrificante GN-80 Boost</strong> é um spray supermultiuso com ação profissional para <strong>lubrificação</strong>, <strong>proteção anticorrosiva</strong> e <strong>desengorduramento</strong>. Sua fórmula remove óxidos e ajuda a soltar peças travadas, como parafusos, porcas e dobradiças.',
+		image: '/imgs/produtos/oleo-gn-80-boost-frente.webp',
+		fotos: [
+			{ src: '/imgs/produtos/oleo-gn-80-boost-com-canudo.webp', alt: 'Óleo Lubrificante GN-80 Boost com canudo aplicador' },
+			{ src: '/imgs/produtos/oleo-gn-80-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Óleo Lubrificante GN-80 Boost' }
+		],
+		desc: 'O <strong>Óleo Lubrificante GN-80 Boost</strong> é um spray supermultiuso com ação profissional para <strong>lubrificação</strong>, <strong>proteção anticorrosiva</strong> e <strong>desengorduramento</strong>. Sua fórmula remove óxidos e ajuda a soltar peças travadas, como parafusos, porcas e dobradiças.<br><br>São <strong>5 funções em um produto</strong>: penetra e solta a oxidação, elimina rangidos, limpa gordura e dissolve resíduos de adesivo, remove a umidade (ajudando a eliminar arcos elétricos e curtos-circuitos) e deixa um filme que protege o metal contra a corrosão.',
 		ondeUsar: [
 			'Parafusos e porcas travados ou enferrujados',
 			'Dobradiças, travas e fechaduras de portas e capô',
@@ -159,15 +176,16 @@ export const products: Product[] = [
 		],
 		comoUsar: [
 			'Agite a lata antes de usar.',
-			'Borrife diretamente na peça. Use o canudinho para lugares estreitos.',
-			'Em parafusos travados, espere alguns minutos para o produto penetrar e depois tente soltar.',
-			'Movimente a peça para espalhar o óleo e remova o excesso com um pano.'
+			'Borrife na superfície. Use o canudinho para lugares estreitos.',
+			'Deixe agir por vários minutos. Em parafusos travados, depois disso tente soltar.',
+			'Para proteger contra a oxidação, não limpe o excesso: ele forma o filme protetor.'
 		],
 		cuidados: cuidadosAerossol,
 		dados: [
 			{ label: 'Tipo', value: 'Óleo lubrificante multiuso em spray' },
-			{ label: 'Funções', value: 'Lubrifica, protege contra corrosão, remove óxidos e desengordura' },
-			{ label: 'Conteúdo', value: '250 ml / 155 g' }
+			{ label: 'Funções', value: 'Lubrifica, remove óxidos (ferrugem), protege contra corrosão e elimina arcos elétricos' },
+			{ label: 'Conteúdo', value: '250 ml / 155 g' },
+			{ label: 'Validade', value: '24 meses' }
 		],
 		specs: specsLata,
 		faq: [
@@ -195,7 +213,11 @@ export const products: Product[] = [
 		seoTitle: 'Limpa Contato Spray Automotivo 250 ml | Boost',
 		seoDescription:
 			'Limpa contato Boost em spray: seca rápido e remove sujeira, poeira, óleo e umidade de conectores elétricos e eletrônicos de carros, motos e aparelhos.',
-		image: '/imgs/boost_limpa-contato.webp',
+		image: '/imgs/produtos/limpa-contato-boost-frente.webp',
+		fotos: [
+			{ src: '/imgs/produtos/limpa-contato-boost-com-canudo.webp', alt: 'Limpa Contato Boost com canudo aplicador' },
+			{ src: '/imgs/produtos/limpa-contato-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Limpa Contato Boost' }
+		],
 		desc: 'O <strong>Limpa Contato Boost</strong> é um spray de ação instantânea feito para <strong>restaurar a condutividade</strong> e limpar contatos elétricos e eletrônicos. A fórmula de <strong>secagem rápida</strong> remove sujeira, poeira, óleo e gordura, protege contra a umidade e ajuda a evitar falhas elétricas. Também oferece proteção antiferrugem.',
 		ondeUsar: [
 			'Conectores e chicotes elétricos do carro e da moto',
@@ -205,17 +227,21 @@ export const products: Product[] = [
 			'Contatos de aparelhos eletrônicos'
 		],
 		comoUsar: [
-			'Desligue o equipamento ou desconecte a bateria antes de limpar.',
-			'Agite a lata e borrife diretamente no contato ou conector.',
-			'Se precisar, use um pincel macio para soltar a sujeira.',
-			'Espere o produto evaporar por completo antes de religar.'
+			'Desligue ou desconecte o equipamento antes de limpar.',
+			'Use em local ventilado.',
+			'Aplique várias vezes até a área ficar completamente limpa.',
+			'Se estiver muito sujo, remova a sujeira com uma escova de cerdas macias.',
+			'Se houver condensação depois da aplicação, limpe com um pano ou flanela.',
+			'Espere o produto secar por completo antes de religar.'
 		],
 		cuidados: cuidadosAerossol,
 		dados: [
 			{ label: 'Tipo', value: 'Limpa contato em spray' },
 			{ label: 'Secagem', value: 'Rápida' },
 			{ label: 'Remove', value: 'Sujeira, poeira, óleo, gordura e umidade' },
-			{ label: 'Conteúdo', value: '250 ml / 155 g' }
+			{ label: 'Indicado para', value: 'Carros, motos e eletrônicos' },
+			{ label: 'Conteúdo', value: '250 ml / 155 g' },
+			{ label: 'Validade', value: '24 meses' }
 		],
 		specs: specsLata,
 		faq: [
@@ -243,7 +269,11 @@ export const products: Product[] = [
 		seoTitle: 'Descarbonizante Automotivo para TBI e Admissão | Boost',
 		seoDescription:
 			'Descarbonizante Boost: limpa corpo de borboleta (TBI), válvulas de admissão e bicos. Para motores a álcool, gasolina, diesel e flex. Seguro para a sonda lambda.',
-		image: '/imgs/boost_descarbonizante.webp',
+		image: '/imgs/produtos/descarbonizante-boost-frente.webp',
+		fotos: [
+			{ src: '/imgs/produtos/descarbonizante-boost-com-canudo.webp', alt: 'Descarbonizante Boost com canudo aplicador' },
+			{ src: '/imgs/produtos/descarbonizante-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Descarbonizante Boost com instruções' }
+		],
 		desc: 'O <strong>Descarbonizante Boost</strong> é um limpador de alta performance para o <strong>corpo de borboleta (TBI)</strong>, as <strong>válvulas de admissão</strong> e os <strong>bicos injetores</strong>. Remove os depósitos de carbono e ajuda o motor a manter o bom funcionamento.<br><br>Foi desenvolvido para motores a álcool, gasolina, diesel e flex. Protege e lubrifica a válvula borboleta e é seguro para sensores de oxigênio (sonda lambda) e catalisadores.',
 		ondeUsar: [
 			'Corpo de borboleta (TBI)',
@@ -253,15 +283,18 @@ export const products: Product[] = [
 			'Motores a álcool, gasolina, diesel e flex'
 		],
 		comoUsar: [
-			'Com o motor desligado, retire a mangueira do filtro de ar para ter acesso ao corpo de borboleta.',
-			'Agite a lata e borrife no corpo de borboleta e na válvula.',
-			'Remova a sujeira solta com um pano ou pincel.',
-			'Para bicos e válvulas, siga as instruções do rótulo.',
-			'Recoloque as peças e espere o produto evaporar antes de dar a partida.',
-			'Recomenda-se repetir a limpeza a cada 3 meses ou 5.000 km.'
+			'Com o motor frio e desligado, encaixe o canudo no bico da lata.',
+			'Retire a mangueira de entrada de ar do coletor de admissão.',
+			'Coloque um pano para absorver o excesso de produto que possa escorrer.',
+			'Borrife jatos no corpo de borboleta por cerca de 5 a 10 segundos, movendo a válvula borboleta com a mão.',
+			'Recoloque a mangueira, retire o pano e descarte corretamente.',
+			'Ligue o motor e deixe funcionar por 1 a 2 minutos.',
+			'Repita a limpeza a cada 3 meses ou 5.000 km. O rótulo traz também um modo de aplicação com o motor ligado.'
 		],
 		cuidados: [
-			'Em corpo de borboleta eletrônico, não force a borboleta com a mão.',
+			'Nunca borrife com o motor quente.',
+			'Não borrife no sensor de fluxo de massa de ar (MAF).',
+			'Não use em excesso: isso pode dificultar a partida.',
 			...cuidadosAerossol
 		],
 		dados: [
@@ -269,7 +302,8 @@ export const products: Product[] = [
 			{ label: 'Motores', value: 'Álcool, gasolina, diesel e flex' },
 			{ label: 'Seguro para', value: 'Sonda lambda e catalisador' },
 			{ label: 'Frequência recomendada', value: 'A cada 3 meses ou 5.000 km' },
-			{ label: 'Conteúdo', value: '250 ml / 155 g' }
+			{ label: 'Conteúdo', value: '250 ml / 155 g' },
+			{ label: 'Validade', value: '24 meses' }
 		],
 		specs: specsLata,
 		faq: [

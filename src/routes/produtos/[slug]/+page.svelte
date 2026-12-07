@@ -12,7 +12,7 @@
 	let { data } = $props();
 	const product = $derived(data.product);
 	const categoria = $derived(getCategoria(product.categoria));
-	const fotos = $derived([product.image, ...(product.fotos ?? [])]);
+	const fotos = $derived([{ src: product.image, alt: product.nomeCompleto }, ...(product.fotos ?? [])]);
 	let fotoAtual = $state(0);
 	const outros = $derived(products.filter((p) => p.slug !== product.slug));
 
@@ -29,7 +29,7 @@
 			'@type': 'Product',
 			name: product.nomeCompleto,
 			description: product.seoDescription,
-			image: fotos.map((f) => absoluteUrl(f)),
+			image: fotos.map((f) => absoluteUrl(f.src)),
 			url: pageUrl,
 			brand: { '@type': 'Brand', name: 'Boost' },
 			category: categoria?.nome,
@@ -101,8 +101,8 @@
 		<div class="space-y-3">
 			<div class="aspect-square overflow-hidden rounded-xl border bg-card">
 				<img
-					src={fotos[fotoAtual]}
-					alt="{product.nomeCompleto}"
+					src={fotos[fotoAtual].src}
+					alt={fotos[fotoAtual].alt}
 					class="w-full h-full object-cover"
 					width="800"
 					height="800"
@@ -119,7 +119,7 @@
 							onclick={() => (fotoAtual = i)}
 							aria-label="Ver foto {i + 1}"
 						>
-							<img src={foto} alt="{product.name} Boost, foto {i + 1}" class="w-full h-full object-cover" />
+							<img src={foto.src} alt={foto.alt} class="w-full h-full object-contain bg-white" loading="lazy" />
 						</button>
 					{/each}
 				</div>
