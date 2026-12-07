@@ -71,9 +71,9 @@ export const products: Product[] = [
 		description: 'Vedação perfeita e resistente.',
 		seoTitle: 'Silicone RTV Automotivo Alta Temperatura 343 °C | Boost',
 		seoDescription:
-			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Veja como aplicar.',
+			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Cinza e preto.',
 		image: '/imgs/boost_rtv-silicone.webp',
-		desc: 'O <strong>RTV Silicone Boost</strong> é um silicone automotivo de alta temperatura, também chamado de <strong>formador de juntas</strong> ou "cola de silicone para motor". Ele substitui ou complementa juntas de papel, cortiça e borracha, vedando contra óleos, água aditivada com glicóis, graxas e fluidos em geral.<br><br>Resiste à alta temperatura e aos ciclos de aquecimento e resfriamento do motor: trabalha estável até <strong>315 °C</strong>, com picos de até <strong>343 °C</strong>. Tem alta flexibilidade e não danifica os sensores de oxigênio (sonda lambda).',
+		desc: 'O <strong>RTV Silicone Boost</strong> é um silicone automotivo de alta temperatura, também chamado de <strong>formador de juntas</strong> ou "cola de silicone para motor". Ele substitui ou complementa juntas de papel, cortiça e borracha, vedando contra óleos, água aditivada com glicóis, graxas e fluidos em geral.<br><br>Resiste à alta temperatura e aos ciclos de aquecimento e resfriamento do motor: trabalha estável até <strong>315 °C</strong>, com picos de até <strong>343 °C</strong>. Tem alta flexibilidade e não danifica os sensores de oxigênio (sonda lambda).<br><br>Disponível nas cores <strong>cinza</strong> e <strong>preto</strong>.',
 		ondeUsar: [
 			'Tampa de válvulas',
 			'Tampa de cárter',
@@ -103,7 +103,7 @@ export const products: Product[] = [
 		],
 		dados: [
 			{ label: 'Tipo', value: 'Silicone RTV formador de juntas' },
-			{ label: 'Cor', value: 'Cinza (grey)' },
+			{ label: 'Cores', value: 'Cinza e preto' },
 			{ label: 'Temperatura de trabalho', value: 'Até 315 °C' },
 			{ label: 'Temperatura de pico', value: 'Até 343 °C' },
 			{ label: 'Resiste a', value: 'Óleos, água aditivada com glicóis, graxas e fluidos em geral' },

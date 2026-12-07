@@ -62,7 +62,8 @@
 		</div>
 
 		<p class="text-xs text-muted-foreground text-center mt-10">
-			© {new Date().getFullYear()} Boost. Todos os direitos reservados.
+			© {new Date().getFullYear()} Boost. Todos os direitos reservados. ·
+			<a href="/politica-de-privacidade" class="underline hover:text-foreground">Política de Privacidade</a>
 		</p>
 	</div>
 </footer>

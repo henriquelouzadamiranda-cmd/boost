@@ -26,6 +26,7 @@ export async function GET() {
 		{ loc: `${SITE_URL}/seja-revendedor`, lastmod: today, priority: '0.9' },
 		{ loc: `${SITE_URL}/onde-comprar`, lastmod: today, priority: '0.8' },
 		{ loc: `${SITE_URL}/blog`, lastmod: today, priority: '0.7' },
+		{ loc: `${SITE_URL}/politica-de-privacidade`, lastmod: today, priority: '0.2' },
 		...posts.map((post) => ({
 			loc: `${SITE_URL}/blog/${post.slug}`,
 			lastmod: new Date(post.date).toISOString().slice(0, 10),

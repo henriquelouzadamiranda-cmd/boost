@@ -178,6 +178,10 @@
 				<IconBrandWhatsapp class="size-5" /> Enviar pelo WhatsApp
 			</Button>
 			<p class="text-xs text-muted-foreground text-center">
+				Os dados não ficam guardados no site: eles só montam a mensagem que você envia pelo WhatsApp.
+				Veja a <a href="/politica-de-privacidade" class="underline">Política de Privacidade</a>.
+			</p>
+			<p class="text-xs text-muted-foreground text-center">
 				Prefere falar direto? <a href={linkWhatsapp('Olá! Quero ser revendedor Boost.')} target="_blank" rel="noopener noreferrer" class="underline">{empresa.whatsappExibicao}</a>
 			</p>
 		</form>

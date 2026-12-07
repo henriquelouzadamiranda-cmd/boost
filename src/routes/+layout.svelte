@@ -3,6 +3,7 @@
 	import { setApp } from '$lib/hooks/app.svelte.js';
 	import Header from '$lib/components/header.svelte';
 	import Footer from '$lib/components/footer.svelte';
+	import WhatsappFlutuante from '$lib/components/whatsapp-flutuante.svelte';
 	import favicon from '$lib/assets/favicon.ico';
 	import favicon16 from '$lib/assets/favicon-16x16.png';
 	import favicon32 from '$lib/assets/favicon-32x32.png';
@@ -30,4 +31,5 @@
 		<slot />
 	</main>
 	<Footer />
+	<WhatsappFlutuante />
 </div>
