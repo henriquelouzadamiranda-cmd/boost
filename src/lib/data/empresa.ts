@@ -10,6 +10,9 @@ export const empresa = {
 	email: 'vendasml@drltrade.com.br',
 	instagram: 'https://www.instagram.com/boost_brasil',
 	instagramUsuario: '@boost_brasil',
+	/** Mostrar os botões/links do Mercado Livre no site?
+	 *  Deixe false enquanto os anúncios não estiverem ativos; troque para true depois. */
+	mostrarMercadoLivre: false,
 	/** Loja no Mercado Livre (usada quando o produto não tem link próprio) */
 	mercadoLivreLoja: 'https://www.mercadolivre.com.br/loja/vf-parts',
 	/** Deixe vazio ('') para não mostrar no rodapé */

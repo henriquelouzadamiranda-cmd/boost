@@ -33,11 +33,11 @@
 				<ul class="space-y-2 text-sm text-muted-foreground">
 					<li><a href="/seja-revendedor" class="hover:text-foreground">Seja revendedor</a></li>
 					<li><a href="/onde-comprar" class="hover:text-foreground">Onde comprar</a></li>
-					<li>
+					{#if empresa.mostrarMercadoLivre}<li>
 						<a href={empresa.mercadoLivreLoja} target="_blank" rel="noopener noreferrer" class="hover:text-foreground"
 							>Mercado Livre</a
 						>
-					</li>
+					</li>{/if}
 					<li><a href="/catalogo-boost.pdf" download class="hover:text-foreground">Catálogo (PDF)</a></li>
 					<li><a href="/blog" class="hover:text-foreground">Blog</a></li>
 				</ul>

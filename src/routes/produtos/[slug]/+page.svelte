@@ -48,7 +48,7 @@
 				priceCurrency: 'BRL',
 				availability: 'https://schema.org/InStock',
 				itemCondition: 'https://schema.org/NewCondition',
-				url: product.mercadoLivre || pageUrl
+				url: (empresa.mostrarMercadoLivre && product.mercadoLivre) || pageUrl
 			};
 		}
 		const breadcrumb = {
@@ -134,8 +134,9 @@
 
 			<div class="rounded-xl border bg-card p-4 space-y-3">
 				<p class="font-semibold">Quer comprar para usar?</p>
-				<div class="grid sm:grid-cols-2 gap-3">
-					<Button
+				<div class={['grid gap-3', empresa.mostrarMercadoLivre && 'sm:grid-cols-2']}>
+					{#if empresa.mostrarMercadoLivre}
+						<Button
 						href={mercadoLivreLink}
 						target="_blank"
 						rel="noopener noreferrer"
@@ -143,6 +144,7 @@
 					>
 						<ShoppingCartIcon class="size-5" /> Comprar no Mercado Livre
 					</Button>
+					{/if}
 					<Button href="/onde-comprar" variant="outline" class="gap-2">
 						<MapPinIcon class="size-5" /> Lojas perto de você
 					</Button>

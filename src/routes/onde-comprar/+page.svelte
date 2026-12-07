@@ -152,7 +152,7 @@
 
 <Seo
 	title="Onde comprar produtos Boost | Lojas e revendedores"
-	description="Encontre lojas e autopeças que vendem os produtos Boost perto de você, ou compre online pelo Mercado Livre."
+	description="Encontre lojas e autopeças que vendem os produtos Boost perto de você."
 	path="/onde-comprar"
 />
 
@@ -226,13 +226,14 @@
 				{:else}
 					<div class="rounded-xl border bg-card p-4 text-sm text-muted-foreground">
 						{#if revendedores.length}
-							Nenhuma loja encontrada para "{busca}". Compre online ou fale com a gente pelo WhatsApp.
+							Nenhuma loja encontrada para "{busca}". Fale com a gente pelo WhatsApp.
 						{:else}
-							Estamos cadastrando as lojas parceiras. Compre online ou fale com a gente.
+							Estamos cadastrando as lojas parceiras. Fale com a gente pelo WhatsApp.
 						{/if}
 					</div>
 				{/each}
 
+				{#if empresa.mostrarMercadoLivre}
 				<div class="rounded-xl border bg-card p-4 space-y-3">
 					<p class="font-semibold flex items-center gap-2"><ShoppingCartIcon class="size-4" /> Compre online</p>
 					<Button
@@ -242,6 +243,7 @@
 						class="w-full bg-yellow-400 text-black hover:bg-yellow-300">Ver no Mercado Livre</Button
 					>
 				</div>
+				{/if}
 				<div class="rounded-xl border bg-card p-4 space-y-3">
 					<p class="font-semibold flex items-center gap-2"><StoreIcon class="size-4" /> Quer vender Boost na sua loja?</p>
 					<Button href="/seja-revendedor" variant="outline" class="w-full">Seja revendedor</Button>
