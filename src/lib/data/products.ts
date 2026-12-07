@@ -71,13 +71,13 @@ export const products: Product[] = [
 		description: 'Vedação perfeita e resistente.',
 		seoTitle: 'Silicone Boost para Motor – RTV Alta Temperatura 343 °C',
 		seoDescription:
-			'Silicone para motor Boost: formador de juntas de alta temperatura, trabalha até 315 °C com picos de 343 °C. Resiste a óleo e água. Cinza e preto.',
+			'Silicone automotivo RTV Boost: formador de juntas de alta temperatura para motor e vedação, até 315 °C com picos de 343 °C. Cinza e preto (black). 105 g.',
 		image: '/imgs/boost_rtv-silicone.webp',
 		fotos: [
 			{ src: '/imgs/produtos/silicone-rtv-preto-boost.webp', alt: 'Silicone RTV Boost preto (black) 105 g' },
 			{ src: '/imgs/produtos/silicone-rtv-boost-verso-instrucoes.webp', alt: 'Verso da embalagem do Silicone RTV Boost com instruções' }
 		],
-		desc: 'O <strong>RTV Silicone Boost</strong> é um silicone automotivo de alta temperatura, também chamado de <strong>formador de juntas</strong> ou "cola de silicone para motor". Ele substitui ou complementa juntas de papel, cortiça e borracha, vedando contra óleos, água aditivada com glicóis, graxas e fluidos em geral.<br><br>Resiste à alta temperatura e aos ciclos de aquecimento e resfriamento do motor: trabalha estável até <strong>315 °C</strong>, com picos de até <strong>343 °C</strong>. Tem alta flexibilidade e não danifica os sensores de oxigênio (sonda lambda).<br><br>Disponível nas cores <strong>cinza</strong> e <strong>preto</strong>.',
+		desc: 'O <strong>RTV Silicone Boost</strong> é um silicone automotivo de alta temperatura, também chamado de <strong>formador de juntas</strong> ou "cola de silicone para motor". Ele substitui ou complementa juntas de papel, cortiça e borracha e funciona como <strong>silicone para vedação</strong> contra óleos, água aditivada com glicóis, graxas e fluidos em geral.<br><br>Resiste à alta temperatura e aos ciclos de aquecimento e resfriamento do motor: trabalha estável até <strong>315 °C</strong>, com picos de até <strong>343 °C</strong>. Tem alta flexibilidade e não danifica os sensores de oxigênio (sonda lambda).<br><br>Disponível nas cores <strong>cinza</strong> e <strong>preto</strong>.',
 		ondeUsar: [
 			'Tampa de válvulas',
 			'Tampa de cárter',
@@ -160,13 +160,13 @@ export const products: Product[] = [
 		description: 'Lubrifica, remove e protege.',
 		seoTitle: 'Óleo Lubrificante Boost GN-80 Multiuso Spray 250 ml',
 		seoDescription:
-			'Óleo lubrificante multiuso GN-80 Boost em spray: lubrifica, protege contra corrosão, remove óxidos e solta parafusos travados. Lata de 250 ml.',
+			'Óleo lubrificante multiuso e desengripante Boost GN-80 em spray: penetra, solta peças travadas, lubrifica e protege contra corrosão. Lata de 250 ml.',
 		image: '/imgs/boost_oleo-lubrificante-gn-80.webp',
 		fotos: [
 			{ src: '/imgs/produtos/oleo-gn-80-boost-com-canudo.webp', alt: 'Óleo Lubrificante GN-80 Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/oleo-gn-80-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Óleo Lubrificante GN-80 Boost' }
 		],
-		desc: 'O <strong>Óleo Lubrificante GN-80 Boost</strong> é um spray supermultiuso com ação profissional para <strong>lubrificação</strong>, <strong>proteção anticorrosiva</strong> e <strong>desengorduramento</strong>. Sua fórmula remove óxidos e ajuda a soltar peças travadas, como parafusos, porcas e dobradiças.<br><br>São <strong>5 funções em um produto</strong>: penetra e solta a oxidação, elimina rangidos, limpa gordura e dissolve resíduos de adesivo, remove a umidade (ajudando a eliminar arcos elétricos e curtos-circuitos) e deixa um filme que protege o metal contra a corrosão.',
+		desc: 'O <strong>Óleo Lubrificante GN-80 Boost</strong> é um spray supermultiuso com ação profissional para <strong>lubrificação</strong>, <strong>proteção anticorrosiva</strong> e <strong>desengorduramento</strong>. Sua fórmula penetra na ferrugem e age como <strong>desengripante</strong>: remove óxidos e ajuda a soltar peças travadas, como parafusos, porcas e dobradiças.<br><br>São <strong>5 funções em um produto</strong>: penetra e solta a oxidação, elimina rangidos, limpa gordura e dissolve resíduos de adesivo, remove a umidade (ajudando a eliminar arcos elétricos e curtos-circuitos) e deixa um filme que protege o metal contra a corrosão.',
 		ondeUsar: [
 			'Parafusos e porcas travados ou enferrujados',
 			'Dobradiças, travas e fechaduras de portas e capô',
@@ -195,6 +195,11 @@ export const products: Product[] = [
 					'Para lubrificar, proteger o metal contra a ferrugem, remover óxidos e ajudar a soltar parafusos, porcas e dobradiças travados.'
 			},
 			{
+				pergunta: 'Qual a diferença entre lubrificante e desengripante?',
+				resposta:
+					'O desengripante penetra na ferrugem e na sujeira para soltar peças presas. O lubrificante diminui o atrito e o desgaste das peças que se movem. O GN-80 faz as duas coisas: penetra e solta a oxidação e, depois, deixa uma película que lubrifica e protege.'
+			},
+			{
 				pergunta: 'Serve para soltar parafuso enferrujado?',
 				resposta:
 					'Sim. Borrife, espere alguns minutos para o produto penetrar na rosca e depois tente soltar.'
@@ -212,13 +217,13 @@ export const products: Product[] = [
 		description: 'Limpeza que restaura a performance elétrica.',
 		seoTitle: 'Limpa Contato Boost Spray 250 ml',
 		seoDescription:
-			'Limpa contato Boost em spray: seca rápido e remove sujeira, poeira, óleo e umidade de conectores elétricos e eletrônicos de carros, motos e aparelhos.',
+			'Limpa contato elétrico Boost em spray: limpeza de componentes elétricos e eletrônicos de carros, motos e aparelhos. Seca rápido. Lata de 250 ml.',
 		image: '/imgs/boost_limpa-contato.webp',
 		fotos: [
 			{ src: '/imgs/produtos/limpa-contato-boost-com-canudo.webp', alt: 'Limpa Contato Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/limpa-contato-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Limpa Contato Boost' }
 		],
-		desc: 'O <strong>Limpa Contato Boost</strong> é um spray de ação instantânea feito para <strong>restaurar a condutividade</strong> e limpar contatos elétricos e eletrônicos. A fórmula de <strong>secagem rápida</strong> remove sujeira, poeira, óleo e gordura, protege contra a umidade e ajuda a evitar falhas elétricas. Também oferece proteção antiferrugem.',
+		desc: 'O <strong>Limpa Contato Boost</strong> é um limpa contato elétrico em spray, de ação instantânea, feito para <strong>restaurar a condutividade</strong> e limpar contatos elétricos e eletrônicos. A fórmula de <strong>secagem rápida</strong> remove sujeira, poeira, óleo e gordura, protege contra a umidade e ajuda a evitar falhas elétricas. Também oferece proteção antiferrugem.',
 		ondeUsar: [
 			'Conectores e chicotes elétricos do carro e da moto',
 			'Terminais e contatos de sensores',
@@ -268,13 +273,13 @@ export const products: Product[] = [
 		description: 'Limpeza profunda do sistema de admissão.',
 		seoTitle: 'Descarbonizante Boost – Limpa TBI e Admissão',
 		seoDescription:
-			'Descarbonizante Boost: limpa corpo de borboleta (TBI), válvulas de admissão e bicos. Para motores a álcool, gasolina, diesel e flex. Seguro para a sonda lambda.',
+			'Descarbonizante automotivo Boost: limpa TBI, limpeza do corpo de borboleta e das válvulas de admissão. Flex, álcool, gasolina e diesel. Seguro para sonda lambda.',
 		image: '/imgs/boost_descarbonizante.webp',
 		fotos: [
 			{ src: '/imgs/produtos/descarbonizante-boost-com-canudo.webp', alt: 'Descarbonizante Boost com canudo aplicador' },
 			{ src: '/imgs/produtos/descarbonizante-boost-verso-rotulo.webp', alt: 'Verso do rótulo do Descarbonizante Boost com instruções' }
 		],
-		desc: 'O <strong>Descarbonizante Boost</strong> é um limpador de alta performance para o <strong>corpo de borboleta (TBI)</strong>, as <strong>válvulas de admissão</strong> e os <strong>bicos injetores</strong>. Remove os depósitos de carbono e ajuda o motor a manter o bom funcionamento.<br><br>Foi desenvolvido para motores a álcool, gasolina, diesel e flex. Protege e lubrifica a válvula borboleta e é seguro para sensores de oxigênio (sonda lambda) e catalisadores.',
+		desc: 'O <strong>Descarbonizante Boost</strong> é um limpa TBI de alta performance, para a limpeza do o <strong>corpo de borboleta (TBI)</strong>, as <strong>válvulas de admissão</strong> e os <strong>bicos injetores</strong>. Remove os depósitos de carbono e ajuda o motor a manter o bom funcionamento.<br><br>Foi desenvolvido para motores a álcool, gasolina, diesel e flex. Protege e lubrifica a válvula borboleta e é seguro para sensores de oxigênio (sonda lambda) e catalisadores.',
 		ondeUsar: [
 			'Corpo de borboleta (TBI)',
 			'Válvula borboleta',

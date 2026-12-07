@@ -43,8 +43,8 @@
 </script>
 
 <Seo
-	title="Seja um revendedor Boost | Produtos automotivos para revenda"
-	description="Revenda os produtos automotivos Boost na sua autopeças ou distribuidora: RTV Silicone, Óleo GN-80, Limpa Contato e Descarbonizante. Compre direto do importador."
+	title="Seja Revendedor Boost | Produtos Automotivos no Atacado"
+	description="Fornecedor de produtos químicos automotivos para autopeças e distribuidoras: silicone RTV, limpa contato, descarbonizante e óleo GN-80 Boost no atacado, direto do importador."
 	path="/seja-revendedor"
 />
 

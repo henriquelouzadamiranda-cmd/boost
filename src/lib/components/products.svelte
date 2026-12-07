@@ -23,6 +23,8 @@
 						<img
 							src={product.image}
 							alt={product.nomeCompleto}
+							loading="lazy"
+							decoding="async"
 							class=" object-fill h-full hover:scale-105 transition-transform duration-300"
 						/>
 					</a>

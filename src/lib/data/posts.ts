@@ -7,6 +7,10 @@ export type Post = {
 	date: string;
 	excerpt: string;
 	image?: string;
+	/** slug do produto relacionado (ex.: 'rtv-silicone'). Mostra um quadro com link no fim do post. */
+	produto?: string;
+	/** Data da última atualização (AAAA-MM-DD), se o post foi revisado */
+	atualizado?: string;
 	content?: Component;
 };
 

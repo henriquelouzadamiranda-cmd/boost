@@ -27,7 +27,9 @@ export const organizationJsonLd = {
 	name: SITE_NAME,
 	alternateName: ['Boost', 'Boost Brasil'],
 	url: SITE_URL,
-	logo: `${SITE_URL}/imgs/boost-logo.svg`,
+	// Google prefere logo em imagem comum (PNG), quadrada, com pelo menos 112 px
+	logo: `${SITE_URL}/android-chrome-512x512.png`,
+	brand: { '@type': 'Brand', name: 'Boost' },
 	description:
 		'Importadora de produtos automotivos para distribuidoras e autopeças em todo o Brasil.',
 	address: {
@@ -44,4 +46,14 @@ export const organizationJsonLd = {
 		areaServed: 'BR',
 		availableLanguage: 'Portuguese'
 	}
+};
+
+export const websiteJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'WebSite',
+	name: SITE_NAME,
+	alternateName: 'Boost',
+	url: `${SITE_URL}/`,
+	inLanguage: 'pt-BR',
+	publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL }
 };

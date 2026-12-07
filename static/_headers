@@ -1,0 +1,9 @@
+# Cache das imagens e ícones (Cloudflare). Se trocar uma imagem, troque também o nome do arquivo.
+/imgs/*
+  Cache-Control: public, max-age=604800
+
+/favicon.ico
+  Cache-Control: public, max-age=604800
+
+/*.png
+  Cache-Control: public, max-age=604800

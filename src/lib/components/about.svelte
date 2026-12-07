@@ -7,6 +7,8 @@
 					<img
 						src="/imgs/produtos_boost.webp"
 						alt="Linha de produtos automotivos Boost"
+						loading="lazy"
+						decoding="async"
 						class="h-auto object-cover rounded-lg"
 					/>
 				</div>

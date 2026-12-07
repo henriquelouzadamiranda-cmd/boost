@@ -264,13 +264,19 @@
 		</section>
 	</div>
 
-	{#if product.blogSlug}
-		<p class="mt-10 text-muted-foreground">
-			Leia mais no blog:
-			<a href="/blog/{product.blogSlug}" class="underline hover:text-foreground"
-				>{product.name}: para que serve e como usar</a
-			>
-		</p>
+	{#if data.artigos.length}
+		<section class="mt-12">
+			<h2 class="text-2xl font-bold mb-4">Artigos sobre o {product.name}</h2>
+			<ul class="space-y-2">
+				{#each data.artigos as artigo}
+					<li>
+						<a href="/blog/{artigo.slug}" class="underline text-muted-foreground hover:text-foreground"
+							>{artigo.title}</a
+						>
+					</li>
+				{/each}
+			</ul>
+		</section>
 	{/if}
 
 	<section class="mt-16">

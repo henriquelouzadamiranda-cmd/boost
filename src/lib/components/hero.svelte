@@ -10,20 +10,30 @@
 	};
 </script>
 
+<svelte:head>
+	<link rel="preconnect" href="https://images.unsplash.com" />
+</svelte:head>
+
 <section class="relative h-screen flex items-center justify-center overflow-hidden">
 	<!-- Background Image with Overlay -->
 	<div class="absolute inset-0 z-0">
 		<img
-			src="https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+			src="https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=75&w=1470&auto=format&fit=crop"
+			srcset="https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=75&w=1470&auto=format&fit=crop 1470w, https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=75&w=1920&auto=format&fit=crop 1920w"
+			sizes="100vw"
 			alt="Motor automotivo"
 			class="w-full h-full object-cover"
+			width="1470"
+			height="980"
+			fetchpriority="high"
+			decoding="async"
 		/>
 		<div class="absolute inset-0 bg-linear-to-b from-black/70 via-black/60 to-background"></div>
 	</div>
 
 	<!-- Content -->
 	<div class="relative z-10 container mx-auto px-4 text-center">
-		<img src="/imgs/boost-logo.svg" alt="Boost" class="mx-auto pb-8 h-auto max-h-40" fetchpriority="high">
+		<img src="/imgs/boost-logo.svg" alt="Boost" class="mx-auto pb-8 h-auto max-h-40">
 		<p class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">A ESCOLHA SEGURA</p>
 		<h1 class="text-xl md:text-2xl font-normal text-white/90 mb-8 max-w-2xl mx-auto">
 			Silicone RTV automotivo, limpa contato, descarbonizante e óleo multiuso Boost para distribuidoras, autopeças e oficinas em todo o Brasil.
