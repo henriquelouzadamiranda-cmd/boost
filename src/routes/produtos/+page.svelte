@@ -2,7 +2,7 @@
 	import Seo from '$lib/components/seo.svelte';
 	import ProductGrid from '$lib/components/product-grid.svelte';
 	import { categorias } from '$lib/data/categorias';
-	import { products, getProductsByCategoria } from '$lib/data/products';
+	import { products } from '$lib/data/products';
 	import { SITE_URL, SITE_NAME } from '$lib/seo';
 
 	const jsonLd = [
@@ -37,20 +37,19 @@
 
 <div class="container mx-auto px-4 py-24 max-w-6xl">
 	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-4">Produtos Boost</h1>
-	<p class="text-lg text-muted-foreground max-w-3xl mb-12">
+	<p class="text-lg text-muted-foreground max-w-3xl mb-6">
 		Produtos automotivos para vedação, lubrificação e limpeza, vendidos em caixa fechada para
-		distribuidoras e autopeças e encontrados nas lojas parceiras e no Mercado Livre.
+		distribuidoras e autopeças e encontrados nas lojas parceiras.
 	</p>
 
-	{#each categorias as cat}
-		<section class="mb-16">
-			<div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
-				<h2 class="text-2xl md:text-3xl font-bold">{cat.nome}</h2>
-				<a href="/categorias/{cat.slug}" class="underline text-muted-foreground hover:text-foreground"
-					>Ver categoria</a
-				>
-			</div>
-			<ProductGrid items={getProductsByCategoria(cat.slug)} />
-		</section>
-	{/each}
+	<nav aria-label="Categorias" class="flex flex-wrap gap-3 mb-10">
+		{#each categorias as cat}
+			<a href="/categorias/{cat.slug}" class="rounded-full border px-4 py-2 text-sm hover:bg-muted"
+				>{cat.nome}</a
+			>
+		{/each}
+	</nav>
+
+	<h2 class="sr-only">Todos os produtos</h2>
+	<ProductGrid items={products} mostrarCategoria />
 </div>
