@@ -1,7 +1,8 @@
 // Endereço principal (oficial) do site. Se trocar de domínio, altere só aqui
 // e no static/robots.txt.
 export const SITE_URL = 'https://boostautobrasil.com.br';
-export const SITE_NAME = 'Boost Auto Brasil';
+// Nome que o Google deve mostrar nos resultados (o mesmo usado em todos os lugares)
+export const SITE_NAME = 'Boost';
 export const DEFAULT_IMAGE = '/imgs/produtos_boost.webp';
 export const WHATSAPP = '+55-31-99880-4464';
 
@@ -25,7 +26,7 @@ export const organizationJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Organization',
 	name: SITE_NAME,
-	alternateName: ['Boost', 'Boost Brasil'],
+	alternateName: ['Boost Auto Brasil', 'Boost Brasil'],
 	url: SITE_URL,
 	// Google prefere logo em imagem comum (PNG), quadrada, com pelo menos 112 px
 	logo: `${SITE_URL}/android-chrome-512x512.png`,
@@ -52,7 +53,7 @@ export const websiteJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'WebSite',
 	name: SITE_NAME,
-	alternateName: 'Boost',
+	alternateName: ['Boost Auto Brasil', 'Boost Brasil'],
 	url: `${SITE_URL}/`,
 	inLanguage: 'pt-BR',
 	publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL }
