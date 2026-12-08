@@ -36,13 +36,13 @@
 />
 
 <div class="container mx-auto px-4 py-24 max-w-6xl">
-	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-4">Produtos Boost</h1>
-	<p class="text-lg text-muted-foreground max-w-3xl mb-6">
+	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-4 entra">Produtos Boost</h1>
+	<p class="text-lg text-muted-foreground max-w-3xl mb-6 entra entra-d1">
 		Produtos automotivos para vedação, lubrificação e limpeza, vendidos em caixa fechada para
 		distribuidoras e autopeças e encontrados nas lojas parceiras.
 	</p>
 
-	<nav aria-label="Categorias" class="flex flex-wrap gap-3 mb-10">
+	<nav aria-label="Categorias" class="flex flex-wrap gap-3 mb-10 entra entra-d2">
 		{#each categorias as cat}
 			<a href="/categorias/{cat.slug}" class="rounded-full border px-4 py-2 text-sm hover:bg-muted"
 				>{cat.nome}</a

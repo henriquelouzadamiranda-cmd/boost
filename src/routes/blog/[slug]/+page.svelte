@@ -59,7 +59,7 @@
         Voltar para o blog
     </Button>
     
-    <header class="mb-10 text-center">
+    <header class="mb-10 text-center entra">
         <h1 class="text-3xl md:text-5xl font-bold mb-4 text-primary leading-tight">{data.post.title}</h1>
         <div class="text-muted-foreground font-medium">
             {new Date(data.post.date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
@@ -67,7 +67,7 @@
     </header>
 
     {#if data.post.image}
-        <div class="w-full h-[300px] md:h-[400px] lg:h-[500px] overflow-hidden rounded-xl shadow-lg mb-12 bg-muted border">
+        <div class="w-full h-[300px] md:h-[400px] lg:h-[500px] overflow-hidden rounded-xl shadow-lg mb-12 bg-muted border entra entra-d1">
             <img src={data.post.image} alt={data.post.title} class="w-full h-full object-cover" fetchpriority="high" />
         </div>
     {/if}
@@ -81,7 +81,7 @@
     </div>
 
     {#if produto}
-        <aside class="mt-12 rounded-xl border bg-card p-4 flex gap-4 items-center">
+        <aside class="mt-12 rounded-xl border bg-card p-4 flex gap-4 items-center revela-sobe card-anima">
             <img src={produto.image} alt={produto.nomeCompleto} class="size-24 rounded-lg object-cover bg-white shrink-0" loading="lazy" />
             <div class="space-y-2">
                 <p class="text-sm text-muted-foreground">Produto citado neste artigo</p>

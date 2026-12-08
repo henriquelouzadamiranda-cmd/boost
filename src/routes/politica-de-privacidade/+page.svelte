@@ -15,7 +15,7 @@
 <article
 	class="container mx-auto px-4 py-24 max-w-3xl leading-relaxed text-foreground/90 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-foreground [&_h2]:mt-10 [&_h2]:mb-3 [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-4 [&_li]:mb-2 [&_a]:underline"
 >
-	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-4">Política de Privacidade</h1>
+	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-4 entra">Política de Privacidade</h1>
 	<p class="text-muted-foreground">Atualizada em {atualizadoEm}.</p>
 
 	<p>

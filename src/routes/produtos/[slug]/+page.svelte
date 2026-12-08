@@ -98,7 +98,7 @@
 	</nav>
 
 	<div class="grid md:grid-cols-2 gap-10 items-start">
-		<div class="space-y-3">
+		<div class="space-y-3 entra">
 			<div class="aspect-square overflow-hidden rounded-xl border bg-card">
 				<img
 					src={fotos[fotoAtual].src}
@@ -126,7 +126,7 @@
 			{/if}
 		</div>
 
-		<div class="space-y-6">
+		<div class="space-y-6 entra entra-d1">
 			<h1 class="text-3xl md:text-4xl font-bold text-primary leading-tight">
 				{product.nomeCompleto}
 			</h1>
@@ -191,12 +191,12 @@
 	<div
 		class="mt-16 grid md:grid-cols-2 gap-10 leading-relaxed text-foreground/90 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-foreground [&_h2]:mb-4"
 	>
-		<section class="md:col-span-2">
+		<section class="md:col-span-2 revela-sobe">
 			<h2>Para que serve o {product.name}</h2>
 			<div>{@html product.desc}</div>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Onde usar</h2>
 			<ul class="space-y-2">
 				{#each product.ondeUsar as item}
@@ -205,7 +205,7 @@
 			</ul>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Como usar</h2>
 			<ol class="list-decimal pl-6 space-y-2">
 				{#each product.comoUsar as passo}
@@ -214,7 +214,7 @@
 			</ol>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Dados do produto</h2>
 			<table class="w-full text-sm border rounded-lg overflow-hidden">
 				<tbody>
@@ -228,7 +228,7 @@
 			</table>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Caixa para distribuidores</h2>
 			<table class="w-full text-sm border rounded-lg overflow-hidden">
 				<tbody>
@@ -242,7 +242,7 @@
 			</table>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Cuidados</h2>
 			<ul class="list-disc pl-6 space-y-2">
 				{#each product.cuidados as c}
@@ -251,7 +251,7 @@
 			</ul>
 		</section>
 
-		<section>
+		<section class="revela-sobe">
 			<h2>Perguntas frequentes</h2>
 			<div class="space-y-3">
 				{#each product.faq as f}
@@ -265,7 +265,7 @@
 	</div>
 
 	{#if data.artigos.length}
-		<section class="mt-12">
+		<section class="mt-12 revela-sobe">
 			<h2 class="text-2xl font-bold mb-4">Artigos sobre o {product.name}</h2>
 			<ul class="space-y-2">
 				{#each data.artigos as artigo}
@@ -280,10 +280,10 @@
 	{/if}
 
 	<section class="mt-16">
-		<h2 class="text-2xl font-bold mb-6">Outros produtos Boost</h2>
-		<div class="grid sm:grid-cols-3 gap-4">
+		<h2 class="text-2xl font-bold mb-6 revela-sobe">Outros produtos Boost</h2>
+		<div class="grid sm:grid-cols-3 gap-4 sequencia">
 			{#each outros as p}
-				<a href="/produtos/{p.slug}" class="rounded-xl border bg-card overflow-hidden hover:shadow-lg transition-shadow">
+				<a href="/produtos/{p.slug}" class="rounded-xl border bg-card overflow-hidden card-anima">
 					<img src={p.image} alt="{p.name} Boost" class="aspect-square object-cover w-full" loading="lazy" />
 					<p class="p-3 font-semibold">{p.name}</p>
 				</a>

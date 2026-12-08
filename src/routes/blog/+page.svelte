@@ -20,12 +20,12 @@
 />
 
 <div class="container mx-auto px-4 py-24">
-	<h1 class="text-4xl font-bold mb-12 text-center text-primary italic">Blog Boost</h1>
+	<h1 class="text-4xl font-bold mb-12 text-center text-primary italic entra">Blog Boost</h1>
 
-	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sequencia">
 		{#each data.posts as post}
 			<Card
-				class="flex flex-col h-full overflow-hidden hover:shadow-lg transition-shadow duration-300 pt-1 px-1"
+				class="flex flex-col h-full overflow-hidden pt-1 px-1 card-anima"
 			>
 				{#if post.image}
 					<div class="w-full h-52 overflow-hidden rounded-xl hover:rounded-xl">

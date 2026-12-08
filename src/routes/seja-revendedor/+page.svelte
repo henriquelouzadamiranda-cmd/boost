@@ -49,7 +49,7 @@
 />
 
 <section class="pt-28 pb-16 bg-card">
-	<div class="container mx-auto px-4 text-center max-w-3xl">
+	<div class="container mx-auto px-4 text-center max-w-3xl entra">
 		<h1 class="text-4xl md:text-6xl font-bold mb-6">SEJA UM REVENDEDOR BOOST</h1>
 		<p class="text-lg text-muted-foreground mb-8">
 			Tem uma autopeças, distribuidora ou loja de produtos automotivos? Revenda a linha Boost
@@ -66,10 +66,10 @@
 
 <section class="py-16 bg-background">
 	<div class="container mx-auto px-4">
-		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">POR QUE REVENDER BOOST</h2>
-		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center revela-sobe">POR QUE REVENDER BOOST</h2>
+		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sequencia">
 			{#each condicoesRevenda as item}
-				<div class="rounded-xl border bg-card p-6">
+				<div class="rounded-xl border bg-card p-6 card-anima">
 					<CheckCircle2Icon class="size-8 text-primary mb-4" />
 					<h3 class="text-lg font-bold mb-2">{item.titulo}</h3>
 					<p class="text-muted-foreground text-sm">{item.texto}</p>
@@ -81,8 +81,8 @@
 
 <section class="py-16 bg-muted/30">
 	<div class="container mx-auto px-4">
-		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">COMO FUNCIONA</h2>
-		<div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center revela-sobe">COMO FUNCIONA</h2>
+		<div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto sequencia">
 			{#each passos as passo}
 				<div class="flex flex-col items-center text-center gap-3">
 					<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center">
@@ -98,8 +98,8 @@
 
 <section class="py-16 bg-background">
 	<div class="container mx-auto px-4">
-		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">PRODUTOS PARA REVENDA</h2>
-		<div class="overflow-x-auto max-w-5xl mx-auto">
+		<h2 class="text-3xl md:text-4xl font-bold mb-10 text-center revela-sobe">PRODUTOS PARA REVENDA</h2>
+		<div class="overflow-x-auto max-w-5xl mx-auto revela-sobe">
 			<table class="w-full text-sm border rounded-lg">
 				<thead class="bg-muted/40">
 					<tr>
@@ -128,7 +128,7 @@
 
 <section id="formulario" class="py-16 bg-card scroll-mt-20">
 	<div class="container mx-auto px-4 max-w-2xl">
-		<h2 class="text-3xl md:text-4xl font-bold mb-4 text-center">QUERO REVENDER</h2>
+		<h2 class="text-3xl md:text-4xl font-bold mb-4 text-center revela-sobe">QUERO REVENDER</h2>
 		<p class="text-muted-foreground text-center mb-8">
 			Preencha e clique em enviar: a mensagem abre pronta no nosso WhatsApp.
 		</p>

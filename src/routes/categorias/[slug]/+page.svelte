@@ -51,13 +51,13 @@
 		<span class="text-foreground">{cat.nome}</span>
 	</nav>
 
-	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-6">{cat.nome}</h1>
-	<div class="text-lg text-foreground/90 leading-relaxed max-w-3xl mb-12">{@html cat.texto}</div>
+	<h1 class="text-3xl md:text-5xl font-bold text-primary mb-6 entra">{cat.nome}</h1>
+	<div class="text-lg text-foreground/90 leading-relaxed max-w-3xl mb-12 entra entra-d1">{@html cat.texto}</div>
 
 	<h2 class="text-2xl font-bold mb-6">Produtos desta categoria</h2>
 	<ProductGrid items={data.itens} />
 
-	<section class="mt-16">
+	<section class="mt-16 revela-sobe">
 		<h2 class="text-2xl font-bold mb-4">Outras categorias</h2>
 		<ul class="flex flex-wrap gap-3">
 			{#each outras as c}

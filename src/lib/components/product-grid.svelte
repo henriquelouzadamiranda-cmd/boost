@@ -8,11 +8,11 @@
 </script>
 
 <!-- Cards centralizados: com poucos produtos não sobra espaço vazio de um lado só -->
-<div class="flex flex-wrap justify-center gap-6">
+<div class="flex flex-wrap justify-center gap-6 sequencia">
 	{#each items as product}
 		{@const cat = getCategoria(product.categoria)}
 		<div
-			class="rounded-xl border bg-card overflow-hidden flex flex-col w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)] max-w-sm"
+			class="card-anima rounded-xl border bg-card overflow-hidden flex flex-col w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)] max-w-sm"
 		>
 			<a href="/produtos/{product.slug}" class="aspect-square overflow-hidden block bg-white">
 				<img

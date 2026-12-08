@@ -157,10 +157,10 @@
 />
 
 <section class="pt-28 pb-10 bg-card">
-	<div class="container mx-auto px-4 text-center max-w-3xl">
+	<div class="container mx-auto px-4 text-center max-w-3xl entra">
 		<h1 class="text-4xl md:text-6xl font-bold mb-4">ONDE COMPRAR</h1>
 		<p class="text-lg text-muted-foreground">
-			Encontre a loja Boost mais perto de você ou compre online.
+			Encontre a loja Boost mais perto de você.
 		</p>
 	</div>
 </section>
@@ -198,7 +198,7 @@
 						<div>
 							<MapPinIcon class="size-12 mx-auto mb-3 text-white" />
 							<p class="text-white text-lg font-semibold">Mapa de lojas em breve</p>
-							<p class="text-white/80 text-sm">Enquanto isso, compre online ou fale com a gente.</p>
+							<p class="text-white/80 text-sm">Enquanto isso, fale com a gente pelo WhatsApp.</p>
 						</div>
 					</div>
 				{/if}
