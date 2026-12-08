@@ -21,7 +21,7 @@
 		image: absoluteUrl(data.post.image ?? DEFAULT_IMAGE),
 		datePublished: data.post.date,
 		dateModified: data.post.atualizado ?? data.post.date,
-		...(produto ? { about: { "@type": "Product", name: produto.nomeCompleto, url: `${SITE_URL}/produtos/${produto.slug}` } } : {}),
+		...(produto ? { about: { "@type": "Thing", name: produto.nomeCompleto, url: `${SITE_URL}/produtos/${produto.slug}` } } : {}),
 		inLanguage: "pt-BR",
 		mainEntityOfPage: `${SITE_URL}/blog/${data.post.slug}`,
 		author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
