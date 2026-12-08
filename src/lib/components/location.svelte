@@ -36,16 +36,16 @@
 
 <section id="onde-comprar" class="py-20 bg-background">
 	<div class="container mx-auto px-4">
-		<div class="text-center mb-12">
+		<div class="text-center mb-12 revela-sobe">
 			<h2 class="text-4xl md:text-5xl font-bold mb-4">ONDE COMPRAR</h2>
 			<p class="text-muted-foreground max-w-2xl mx-auto">
 				{empresa.mostrarMercadoLivre ? 'Compre online, encontre uma loja perto de você ou revenda os produtos Boost.' : 'Encontre uma loja perto de você ou revenda os produtos Boost.'}
 			</p>
 		</div>
 
-		<div class={['grid gap-6 max-w-5xl mx-auto', opcoes.length === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2']}>
+		<div class={['grid gap-6 max-w-5xl mx-auto sequencia', opcoes.length === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2']}>
 			{#each opcoes as op}
-				<div class="rounded-xl border bg-card p-6 flex flex-col items-center text-center gap-4">
+				<div class="rounded-xl border bg-card p-6 flex flex-col items-center text-center gap-4 card-anima">
 					<div class="size-14 rounded-full bg-primary/20 flex items-center justify-center">
 						<op.icon class="size-7 text-primary" />
 					</div>

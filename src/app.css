@@ -124,3 +124,75 @@ img {
 	margin: 0 auto;
 	border-radius: calc(var(--radius) + 4px)
 }
+/* ============================================================
+   Animações da página inicial (mesmo estilo do HL Connect)
+   - entrada do topo ao abrir a página
+   - blocos aparecem ao rolar (navegadores atuais)
+   - cards sobem e ganham borda azul ao passar o mouse
+   Quem pede "reduzir movimento" no aparelho vê tudo parado.
+   ============================================================ */
+/* Azul do logo da Boost */
+:root { --boost-azul: #0095ff; }
+
+@keyframes boost-entra {
+	from { opacity: 0; translate: 0 24px; }
+	to { opacity: 1; translate: 0 0; }
+}
+@keyframes boost-zoom {
+	from { scale: 1.12; }
+	to { scale: 1; }
+}
+@keyframes boost-pulsa {
+	0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--boost-azul) 55%, transparent); }
+	50% { box-shadow: 0 0 0 12px transparent; }
+}
+@keyframes boost-revela-sobe {
+	from { opacity: 0; translate: 0 40px; scale: 0.97; }
+	to { opacity: 1; translate: 0 0; scale: 1; }
+}
+@keyframes boost-revela-esq {
+	from { opacity: 0; translate: -60px 0; }
+	to { opacity: 1; translate: 0 0; }
+}
+@keyframes boost-revela-dir {
+	from { opacity: 0; translate: 60px 0; }
+	to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.entra { animation: boost-entra 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+	.entra-d1 { animation-delay: 0.15s; }
+	.entra-d2 { animation-delay: 0.3s; }
+	.entra-d3 { animation-delay: 0.45s; }
+	.hero-zoom { animation: boost-zoom 1.6s ease-out both; }
+	.pulsa { animation: boost-pulsa 2.4s ease-in-out 1.5s infinite; }
+
+	.card-anima {
+		transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+	}
+	.card-anima:hover {
+		transform: translateY(-6px);
+		border-color: var(--boost-azul);
+		box-shadow: 0 12px 30px -12px color-mix(in oklab, var(--boost-azul) 45%, transparent);
+	}
+
+	@supports (animation-timeline: view()) {
+		.revela-sobe,
+		.revela-esq,
+		.revela-dir,
+		.sequencia > * {
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 60%;
+		}
+		.revela-sobe { animation-name: boost-revela-sobe; }
+		.revela-esq { animation-name: boost-revela-esq; }
+		.revela-dir { animation-name: boost-revela-dir; }
+		.sequencia > * { animation-name: boost-revela-sobe; }
+		/* cards aparecem um depois do outro */
+		.sequencia > *:nth-child(2) { animation-range: entry 10% entry 70%; }
+		.sequencia > *:nth-child(3) { animation-range: entry 20% entry 80%; }
+		.sequencia > *:nth-child(4) { animation-range: entry 30% entry 90%; }
+	}
+}

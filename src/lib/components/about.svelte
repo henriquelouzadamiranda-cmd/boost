@@ -2,7 +2,7 @@
 	<div class="container mx-auto px-4">
 		<div class="grid lg:grid-cols-2 gap-12 items-center">
 			<!-- Image -->
-			<div class="relative">
+			<div class="relative revela-esq">
 				<div class="aspect-square overflow-hidden shadow-lg-2xl align-middle content-center">
 					<img
 						src="/imgs/produtos_boost.webp"
@@ -15,7 +15,7 @@
 			</div>
 
 			<!-- Content -->
-			<div class="space-y-6">
+			<div class="space-y-6 revela-dir">
 				<h2 class="text-4xl md:text-5xl font-bold">QUEM É A BOOST</h2>
 
 				<p class="text-muted-foreground leading-relaxed">

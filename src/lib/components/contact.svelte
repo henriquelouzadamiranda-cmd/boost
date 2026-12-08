@@ -13,15 +13,15 @@
 	</div>
 
 	<div class="container mx-auto px-4 relative z-10">
-		<div class="text-center mb-12">
+		<div class="text-center mb-12 revela-sobe">
 			<h2 class="text-4xl md:text-5xl font-bold mb-4">CONTATO</h2>
 			<p class="text-muted-foreground max-w-2xl mx-auto">
 				Tem dúvida sobre algum produto, quer ser parceiro ou precisa de suporte? <br /> Fale com a gente.
 			</p>
 		</div>
 
-		<div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-			<Card class="text-center hover:shadow-lg-lg transition-shadow-lg">
+		<div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto sequencia">
+			<Card class="text-center card-anima">
 				<CardHeader>
 					<div
 						class="size-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4"
@@ -39,7 +39,7 @@
 				</CardContent>
 			</Card>
 
-			<Card class="text-center hover:shadow-lg-lg transition-shadow-lg">
+			<Card class="text-center card-anima">
 				<CardHeader>
 					<div
 						class="size-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4"
@@ -53,7 +53,7 @@
 				</CardContent>
 			</Card>
 
-			<Card class="text-center hover:shadow-lg-lg transition-shadow-lg">
+			<Card class="text-center card-anima">
 				<CardHeader>
 					<div
 						class="size-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4"

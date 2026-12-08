@@ -22,7 +22,7 @@
 			srcset="https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=70&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=75&w=1470&auto=format&fit=crop 1470w, https://images.unsplash.com/photo-1593142927924-087946ba0a16?q=75&w=1920&auto=format&fit=crop 1920w"
 			sizes="100vw"
 			alt="Motor automotivo"
-			class="w-full h-full object-cover"
+			class="w-full h-full object-cover hero-zoom"
 			width="1470"
 			height="980"
 			fetchpriority="high"
@@ -33,13 +33,13 @@
 
 	<!-- Content -->
 	<div class="relative z-10 container mx-auto px-4 text-center">
-		<img src="/imgs/boost-logo.svg" alt="Boost" class="mx-auto pb-8 h-auto max-h-40">
-		<p class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">A ESCOLHA SEGURA</p>
-		<h1 class="text-xl md:text-2xl font-normal text-white/90 mb-8 max-w-2xl mx-auto">
+		<img src="/imgs/boost-logo.svg" alt="Boost" class="mx-auto pb-8 h-auto max-h-40 entra">
+		<p class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight entra entra-d1">A ESCOLHA SEGURA</p>
+		<h1 class="text-xl md:text-2xl font-normal text-white/90 mb-8 max-w-2xl mx-auto entra entra-d2">
 			Silicone RTV automotivo, limpa contato, descarbonizante e óleo multiuso Boost para distribuidoras, autopeças e oficinas em todo o Brasil.
 		</h1>
-		<div class="flex flex-col sm:flex-row gap-4 justify-center">
-			<Button size="lg" class="text-lg px-8" onclick={scrollToProducts}
+		<div class="flex flex-col sm:flex-row gap-4 justify-center entra entra-d3">
+			<Button size="lg" class="text-lg px-8 pulsa" onclick={scrollToProducts}
 				>Conheça nossos produtos</Button
 			>
 			<Button

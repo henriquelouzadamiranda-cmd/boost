@@ -30,7 +30,7 @@
 	</div>
 
 	<div class="container mx-auto px-4 relative z-10">
-		<div class="mb-12">
+		<div class="mb-12 revela-sobe">
 			<h2 class="text-4xl md:text-5xl font-bold mb-4">
 				POR QUE
 				<br />
@@ -42,7 +42,7 @@
 			</p>
 		</div>
 
-		<div class="grid md:grid-cols-3 gap-8">
+		<div class="grid md:grid-cols-3 gap-8 sequencia">
 			{#each benefits as benefit}
 				<div class="flex flex-col items-center text-center gap-4">
 					<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center">

@@ -7,7 +7,7 @@
 
 <section id="produtos" class="py-20 bg-muted/30">
 	<div class="container mx-auto px-4">
-		<div class="text-center mb-12">
+		<div class="text-center mb-12 revela-sobe">
 			<h2 class="text-4xl md:text-5xl font-bold mb-4">NOSSOS PRODUTOS</h2>
 			<p class="text-muted-foreground">
 				<a href="/categorias/silicone-e-vedacao" class="underline hover:text-foreground">Silicone e vedação</a> ·
@@ -16,9 +16,9 @@
 			</p>
 		</div>
 
-		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sequencia">
 			{#each products as product}
-				<Card class="overflow-hidden hover:shadow-lg-xl transition-shadow-lg duration-300 pt-0">
+				<Card class="overflow-hidden pt-0 card-anima">
 					<a href="/produtos/{product.slug}" class="aspect-square overflow-hidden block">
 						<img
 							src={product.image}
